@@ -1,0 +1,5 @@
+outcome,eta_squared,permutation_p,assets,holm_p,decision_5pct
+Noise_Gap,0.19030387440945634,0.0902,40,0.1804,do_not_reject
+Norm_ACV1,0.2168177649973695,0.0552,40,0.166,do_not_reject
+Signature_Area,0.1852765794022592,0.0952,40,0.1804,do_not_reject
+Zero_Return_Share,0.2378888681302729,0.0415,40,0.166,do_not_reject

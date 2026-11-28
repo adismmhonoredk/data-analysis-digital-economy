@@ -1,0 +1,13 @@
+{
+  "02_data/processed/candidate_daily_all_periods.parquet": "324ac1959d27eb5827d883d5477f3b0674c6ca6fc7abbbea9bc09a85ec6c924d",
+  "02_data/processed/candidate_window_all_periods.parquet": "49e66fe20dd27c14e32fdeaaad20f40b624c8b0ca4013f663591f094c8180e98",
+  "02_data/processed/candidate_compact_cache.json": "0613b372948bc397c4eb28ddec3bbfed6c6a1a6ce75b3d893e096c557910ac10",
+  "02_data/processed/fomc_hourly_panel.parquet": "d87af5b69495e6a149037061a3f6a4975849e1404fc06fe11df41a22e9447134",
+  "02_data/manifests/selection_month_liquidity_cache.parquet": "487bf274d6a2ceb150f7b150b9311492093ffcab46da202ee495e5d02b68aca0",
+  "02_data/manifests/raw_download_manifest.parquet": "8a3d29627ebce5c6910a1a955fe3bdee05dcca3e849907af21e41395f9655122",
+  "02_data/manifests/zip_schema_audit.parquet": "b0a1222aff65b0ceef1267fb18223f8112fad98a0160793baa7a7db6fd16c420",
+  "02_data/raw/binance_spot_1m/monthly/BTCUSDT-1m-2024-12.zip": "58fef0b7c7abce7a0201efd04ed3732f236f607f3fcecf228fb8384cad1ae2c1",
+  "02_data/raw/binance_spot_1m/monthly/BTCUSDT-1m-2025-01.zip": "8d028b2f91aad57d6b693d44449c93f9c4b7044f55f298c8a3ac40ab676dafac",
+  "02_data/raw/binance_spot_1m/daily_validation/BTCUSDT-1m-2024-12-15.zip": "5781e5cdb6ec14a08af5a279bea304966619a2e171e86d2f458dadd998334e9f",
+  "02_data/raw/binance_spot_1m/daily_validation/BTCUSDT-1m-2025-01-15.zip": "19da1082d8d1d64b38418ea0d056d3938b71c518da7cc8b7e235b7fa43401f55"
+}

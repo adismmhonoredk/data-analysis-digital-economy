@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the research manuscript when referring to the analysis or its results."
+type: software
+title: "Data Analysis in the Digital Economy: Market Microstructure and Integration"
+authors:
+  - family-names: Heidarpoor
+    given-names: Mahdi
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Heidarpoor
+      given-names: Mahdi
+  title: "Microstructure Noise and Market Integration in the 24/7 Digital Economy: Evidence from Cryptocurrency Markets, 2021–2026"
+  year: 2026
